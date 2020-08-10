@@ -10,7 +10,7 @@
 * [Common](https://github.com/bjanderson70/sf-accc-dx/wiki/Common)
 * [Examples](https://github.com/bjanderson70/sf-accc-dx/wiki/Examples)
 * [Platform Events](https://github.com/bjanderson70/sf-accc-dx/wiki/Platform-Events)
-* [Platform Events Document](https://github.com/bjanderson70/sf-accc-dx/blob/merge-th/PE-Framework.pdf)
+* [Platform Events Document](https://github.com/bjanderson70/sf-accc-dx/blob/master/docs/PE-Framework.pdf)
 * [Processing via Triggers](https://github.com/bjanderson70/sf-accc-dx/blob/merge-th/Trigger%20Processing.pdf)
 * [Runtime Environment](https://github.com/bjanderson70/sf-accc-dx/wiki/ACCC-Runtime-(Simple-View))
 * [Custom & Big Objects](https://github.com/bjanderson70/sf-accc-dx/wiki/Custom-and-Big-Objects-in-ACCC)
